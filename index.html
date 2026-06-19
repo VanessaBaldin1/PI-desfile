@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto Rededaora — Desfile de Figurinos e Maquiagem 2026. Arte, criatividade e transformação.">
+    <meta name="theme-color" content="#050505">
+    <title>Rededaora — Desfile de Figurinos & Maquiagem 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/fontsource-inter@4.5.0/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/fontsource-playfair-display@4.5.0/index.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="/assets/img/favicon/faviconrede.jpg" type="image/x-icon">
+
+    
+</head>
+<body>
+
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cDot"></div>
+    <div class="cursor-ring" id="cRing"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-text"><span>Rededaora</span></div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lb" id="lb">
+        <button class="lb-close" aria-label="Fechar">✕</button>
+        <img id="lbImg" src="" alt="">
+        <div class="lb-caption" id="lbCaption"></div>
+    </div>
+
+    <!-- ==========================================
+         NAVBAR
+         ========================================== -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo"><em>Rededaora</em></a>
+        <ul class="nav-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#video">Vídeos</a></li>
+            <li><a href="#mural">Processo Criativo</a></li>
+            <li><a href="#programacao">Programação</a></li>
+            <li><a href="#cta" class="nav-btn">Saiba mais</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#sobre" class="mlink">Sobre</a>
+        <a href="#galeria" class="mlink">Galeria</a>
+        <a href="#video" class="mlink">Vídeos</a>
+        <a href="#mural" class="mlink">Processo Criativo</a>
+        <a href="#programacao" class="mlink">Programação</a>
+    </div>
+
+    <!-- ==========================================
+         HERO
+         ========================================== -->
+    <section class="hero" id="hero">
+        <div class="hero-glow hero-gold"></div>
+        <div class="hero-glow hero-rose"></div>
+        <div class="hero-line"></div>
+
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <div class="hero-tag-line"></div>
+                    <span class="hero-tag-text">Projeto Rededaora — Edição 2026</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="hero-line-overflow"><span class="hero-word">Desfile de</span></span>
+                    <span class="hero-line-overflow"><span class="hero-word"><span class="hero-title-i">Figurinos</span></span></span>
+                    <span class="hero-line-overflow"><span class="hero-word">& <span class="hero-title-i2">Maquiagem</span></span></span>
+                </h1>
+
+                <p class="hero-desc">
+                    Uma celebração da criatividade, arte e transformação. 
+                    Nossas alunas apresentam o resultado de meses de 
+                    dedicação e paixão pelo design.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#galeria" class="btn-1">
+                        Explorar Galeria
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#mural" class="btn-2">Processo Criativo</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-img-frame">
+                    <img src="/assets/img/maquiagem/preparativojuntos.jpg" alt="Turma de figurino e maquiagem juntos">
+                    <div class="hero-img-shade"></div>
+                </div>
+                <div class="hero-float">
+                    <div class="hero-float-icon">✦</div>
+                    <div class="hero-float-text">
+                        <strong>1ª Edição</strong>
+                        <span>São Paulo · 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-marquee">
+            <div class="marquee-track">
+                <span class="marquee-item">Figurinos Autorais</span>
+                <span class="marquee-item">Maquiagem Artística</span>
+                <span class="marquee-item">Design de Moda</span>
+                <span class="marquee-item">Criatividade</span>
+                <span class="marquee-item">Transformação</span>
+                <span class="marquee-item">Arte em Cena</span>
+                <span class="marquee-item">Figurinos Autorais</span>
+                <span class="marquee-item">Maquiagem Artística</span>
+                <span class="marquee-item">Design de Moda</span>
+                <span class="marquee-item">Criatividade</span>
+                <span class="marquee-item">Transformação</span>
+                <span class="marquee-item">Arte em Cena</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT
+         ========================================== -->
+    <section class="sec about" id="sobre">
+        <div class="wrap">
+            <div class="about-grid">
+                <div>
+                    <div class="sec-label rv">
+                        <div class="sec-label-bar"></div>
+                        <span class="sec-label-txt">Sobre o Evento</span>
+                    </div>
+                    <h2 class="sec-title rv rv-d1">Onde a arte encontra<br>a <em style="color:var(--gold);font-style:italic;font-weight:400;">transformação.</em></h2>
+                    <p class="sec-sub rv rv-d2">
+                        O Projeto Rededaora é um programa educacional que desenvolve 
+                        o talento criativo de nossas alunas através da moda, figurino 
+                        e maquiagem artística. O desfile anual é o grande momento 
+                        de celebração onde cada criação ganha vida no palco.
+                    </p>
+                    <p class="sec-sub rv rv-d3" style="margin-top:0.8rem;">
+                        Cada figurino e cada maquiagem conta uma história única, 
+                        resultado de pesquisa, experimentação e muita dedicação.
+                    </p>
+                </div>
+                <div class="rv rv-d2">
+                    <div class="about-img-wrap">
+                        <img src="/assets/img/maquiagem/juntos1.jpeg" alt="Bastidores do desfile com alunas se preparando" loading="lazy">
+                        <div class="about-img-label">Bastidores · 2026</div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-num" data-count="11">0</div>
+                            <div class="stat-label">Figurinos Criados</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-count="11">0</div>
+                            <div class="stat-label">Looks de Maquiagem</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-count="24">0</div>
+                            <div class="stat-label">Alunas Envolvidas</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-count="4">0</div>
+                            <div class="stat-label">Meses de Preparação</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         BIG MARQUEE TEXT
+         ========================================== -->
+    <div class="big-marquee">
+        <div class="big-marquee-track">
+            <span class="big-marquee-text">Criação <span class="dot"></span></span>
+            <span class="big-marquee-text">Design <span class="dot"></span></span>
+            <span class="big-marquee-text">Maquiagem <span class="dot"></span></span>
+            <span class="big-marquee-text">Figurino <span class="dot"></span></span>
+            <span class="big-marquee-text">Arte <span class="dot"></span></span>
+            <span class="big-marquee-text">Criação <span class="dot"></span></span>
+            <span class="big-marquee-text">Design <span class="dot"></span></span>
+            <span class="big-marquee-text">Maquiagem <span class="dot"></span></span>
+            <span class="big-marquee-text">Figurino <span class="dot"></span></span>
+            <span class="big-marquee-text">Arte <span class="dot"></span></span>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         GALLERY
+         ========================================== -->
+    <section class="sec" id="galeria">
+        <div class="wrap">
+            <div class="sec-label rv">
+                <div class="sec-label-bar"></div>
+                <span class="sec-label-txt">Galeria do Evento</span>
+            </div>
+            <h2 class="sec-title rv rv-d1">Momentos que<br>antecederam o brilho no palco.</h2>
+            <p class="sec-sub rv rv-d2">
+                Registros exclusivos dos figurinos, maquiagens e toda a energia da preparação dos bastidores do nosso desfile.
+            </p>
+
+            <div class="gallery-grid">
+                <div class="gal rv" data-caption="Ajustes finais antes do grande dia">
+                    <img src="/assets/img/maquiagem/figurino-preparativo2.jpeg" alt="Equipe de figurino" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Equipe de figurino</h4>
+                        <span class="gal-meta">Ajustes finais</span>
+                    </div>
+                </div>
+
+                <div class="gal rv rv-d1" data-caption="Aluna maquiando a modelo — Maquiadora/aluna">
+                    <img src="/assets/img/maquiagem/maquiagem2.jpeg" alt="Aluna maquiando modelo" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Maquiadora/aluna</h4>
+                        <span class="gal-meta">Aluna maquiando</span>
+                    </div>
+                </div>
+
+                <div class="gal rv rv-d2" data-caption="Cores que celebram cultura, força e tradição — Maquiagem indígena">
+                    <img src="/assets/img/maquiagem/maquiagem-socorro.jpeg" alt="Maquiagem artística indígena" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Maquiagem indígena</h4>
+                        <span class="gal-meta">indígena</span>
+                    </div>
+                </div>
+
+                <div class="gal rv rv-d3" data-caption="Detalhes finais que fazem toda a diferença — Figurino e ajustes finais">
+                    <img src="/assets/img/maquiagem/figurino-preparativo1.jpeg" alt="Figurino e ajustes finais" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Figurino e ajustes finais</h4>
+                        <span class="gal-meta">Figurino ganha vida</span>
+                    </div>
+                </div>
+
+                <div class="gal rv rv-d4" data-caption="Entre provas e pincéis, nasce o desfile — Figuro e maquiagem">
+                    <img src="/assets/img/maquiagem/figurino-e-maquigem-prova1.jpeg" alt="Figuro e maquiagem" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Cores em Cena</h4>
+                        <span class="gal-meta">Figuro e maquiagem</span>
+                    </div>
+                </div>
+
+                <div class="gal rv rv-d5" data-caption="O segredo da maquiagem começa na preparação da pele — Maquiagem preparação de pele">
+                    <img src="assets/img/maquiagem/maquiagem-1.jpeg" alt="Maquiagem preparação de pele" loading="lazy">
+                    <div class="gal-info">
+                        <h4 class="gal-title">Preparação de pele</h4>
+                        <span class="gal-meta">Maquiagem preparação de pele</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         VIDEO
+         ========================================== -->
+    <section class="sec video-sec" id="video">
+        <div class="wrap">
+            <div class="sec-label rv">
+                <div class="sec-label-bar"></div>
+                <span class="sec-label-txt">Showreel</span>
+            </div>
+            <h2 class="sec-title rv rv-d1">Bastidores antes da <em style="color:var(--gold);font-style:italic;font-weight:400;">emoção</em> do palco.</h2>
+            <p class="sec-sub rv rv-d2">
+                Assista ao vídeo completo dos bastidores do desfile e sinta toda a energia antes do grande dia inesquecível.
+            </p>
+
+            <div class="video-frame rv rv-d3" onclick="alert('Funcionalidade de vídeo será integrada em breve!')">
+                <img src="/assets/img/maquiagem/preparativojuntos.jpg" alt="Preview do showreel">
+                <div class="video-ov">
+                    <div class="play-circle">
+                        <svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg>
+                    </div>
+                    <span class="video-label">Showreel Completo — 4:32</span>
+                </div>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-mini rv rv-d4" onclick="alert('Funcionalidade de vídeo será integrada em breve!')">
+                    <img src="/assets/img/maquiagem/juntos1.jpeg" alt="Bastidores do desfile" loading="lazy">
+                    <div class="video-mini-ov">
+                        <div class="mini-play"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div>
+                    </div>
+                </div>
+                <div class="video-mini rv rv-d5" onclick="alert('Funcionalidade de vídeo será integrada em breve!')">
+                    <img src="/assets/img/maquiagem/figurino-preparativo2.jpeg" alt="Making of da maquiagem" loading="lazy">
+                    <div class="video-mini-ov">
+                        <div class="mini-play"><svg viewBox="0 0 24 24"><polygon points="8,5 20,12 8,19"/></svg></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         MURAL DO PROCESSO CRIATIVO
+         ========================================== -->
+    <!-- <section class="sec" id="mural">
+        <div class="wrap">
+            <div class="mural-header">
+                <div class="sec-label rv">
+                    <div class="sec-label-bar"></div>
+                    <span class="sec-label-txt">Bastidores & Criação</span>
+                </div>
+                <h2 class="sec-title rv rv-d1">Mural do<br>Processo Criativo</h2>
+                <p class="sec-sub rv rv-d2">
+                    Do primeiro sketch ao figurino finalizado — cada etapa 
+                    da jornada criativa das nossas alunas.
+                </p>
+            </div>
+
+            <div class="mural-grid">
+                <div class="mural-card rv">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/13dc80c58-5600-4607-96f6-364815cb3a15.png" alt="Moodboard e referências visuais" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Pesquisa</span>
+                        <h4 class="mural-title">Moodboard & Referências</h4>
+                        <p class="mural-desc">Coleta de referências visuais e seleção de paletas de cores para cada coleção.</p>
+                    </div>
+                </div>
+
+                <div class="mural-card rv rv-d1">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/13706152c-861e-4c77-804f-110642ea0786.png" alt="Sketches iniciais dos figurinos" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Design</span>
+                        <h4 class="mural-title">Primeiros Sketches</h4>
+                        <p class="mural-desc">Do papel à realidade — os croquis que deram origem aos figurinos.</p>
+                    </div>
+                </div>
+
+                <div class="mural-card rv rv-d2">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/16b7d5c1e-f861-43be-83ed-6c3127f70e6d.png" alt="Ateliê de costura e confecção" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Confecção</span>
+                        <h4 class="mural-title">Ateliê em Ação</h4>
+                        <p class="mural-desc">Horas de costura, ajustes e acabamento à mão para cada peça única.</p>
+                    </div>
+                </div>
+
+                <div class="mural-card rv rv-d3">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/16353bcf2-6e42-4626-8f26-7abc1be59234.png" alt="Provas e ajustes no manequim" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Ajustes</span>
+                        <h4 class="mural-title">Provas & Ajustes</h4>
+                        <p class="mural-desc">O momento crucial — cada alfinete aproxima o figurino da perfeição.</p>
+                    </div>
+                </div>
+
+                <div class="mural-card rv rv-d4">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/10180fc6d-bcb8-415a-95c9-5e96b99a9223.png" alt="Maquiagem sendo aplicada nos bastidores" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Maquiagem</span>
+                        <h4 class="mural-title">Transformação Final</h4>
+                        <p class="mural-desc">Os bastidores da maquiagem — onde o talento artístico se revela.</p>
+                    </div>
+                </div>
+
+                <div class="mural-card rv rv-d5">
+                    <div class="mural-img">
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/16cb78465-ec94-447a-be1f-50568ecfad69.png" alt="Detalhes de bordado artesanal" loading="lazy">
+                    </div>
+                    <div class="mural-body">
+                        <span class="mural-tag">Detalhes</span>
+                        <h4 class="mural-title">Bordados & Acabamentos</h4>
+                        <p class="mural-desc">Cada bordado, cada aplique — os detalhes artesanais que fazem a diferença.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+<!-- Teste cards mural -->
+ <section class="sec" id="mural">
+    <div class="wrap">
+
+        <div class="mural-header">
+            <div class="sec-label">
+                <div class="sec-label-bar"></div>
+                <span class="sec-label-txt">Bastidores & Criação</span>
+            </div>
+
+            <h2 class="sec-title">
+                Mural do<br>Processo Criativo
+            </h2>
+
+            <p class="sec-sub">
+                Do primeiro desenho ao visual completo, acompanhamos cada etapa da jornada
+                 dos nossos alunos e alunas de figurino e maquiagem.
+            </p>
+        </div>
+
+        <!-- GRID -->
+        <div class="mural-grid">
+
+            <!-- CARD Projeto Denaide-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/denaide/moodboard-denaide.png" alt="moodboard aluna Denaide">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluna Denaide
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/denaide/denaide1.png" alt="criando suas peças">
+
+                        <img src="/assets/img/projetos/denaide/denaide2.png" alt="criando suas peças">
+
+                        <img src="/assets/img/projetos/denaide/denaide3.png" alt="criando suas peças">
+
+                        <img src="assets/img/projetos/denaide/moodboard-denaide.png" alt="">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+           <!-- CARD Projeto Bruna-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/bruna/moodboard-bruna.png" alt="moodboard aluna Bruna">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluna Bruna
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/bruna/bruna1.png" alt="criando suas peças">
+
+                        <img src="/assets/img/projetos/bruna/bruna2.png" alt="criando suas peças">
+
+                        <img src="/assets/img/projetos/bruna/bruna3.png" alt="criando suas peças">
+
+                        <img src="/assets/img/projetos/bruna/moodboard-bruna.png" alt="">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+          <!-- CARD Projeto Cleidy e Domenica-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/cleidy-e-domenica/moodboard-cleidy-e- domenica.jpeg" alt="moodboard alunas cleidy e domenica">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Alunas Cleidy e Domenica
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/cleidy-e-domenica/cleidy.jpeg" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/cleidy-e-domenica/cleidy1.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/cleidy-e-domenica/cleidy2.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/cleidy-e-domenica/moodboard-cleidy-e- domenica.jpeg" alt="">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+         <!-- CARD Projeto Sophi e Raul-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/sophieraul/moodboard-sophi-e-raul.png" alt="moodboard alunos Sophia e Raul">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Alunos Sophia e Raul
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/sophieraul/sophi-e-raul.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/sophieraul/sophi-e-raul2.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/sophieraul/soph-e-raul3.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/sophieraul/moodboard-sophi-e-raul.png" alt="">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+                <!-- CARD Projeto Daniel e Rael-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/danielerael/moodboard-daniel-e-rael.png" alt="moodboard alunos Daniel e Rael">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Alunos Daniel e Rael
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/danielerael/danielerael1.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/danielerael/danielerael2.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/danielerael/danielerael3.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/danielerael/moodboard-daniel-e-rael.png" alt="">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- CARD Projeto Carla-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/carla/carla.png" alt="moodboard aluna Carla">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluna Carla
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/carla/carla.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/carla/carla2.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/carla/carla3.png" alt="referências criativas">
+
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+   <!-- CARD Projeto Vitoria-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/vitoria/moorboard-vitoria.png" alt="moodboard aluna Vitoria">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluna Vitoria
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/vitoria/vitoria.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/vitoria/moorboard-vitoria.png" alt="referências criativas">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+ <!-- CARD Projeto Maria Eduarda-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/mariaeduarda/moodboard-mariaeduarda.png" alt="moodboard aluna Maria Eduarda">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluna Maria Eduarda
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/mariaeduarda/mariaeduarda.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/mariaeduarda/mariaeduarda2.png" alt="referências criativas">
+
+                         <img src="/assets/img/projetos/mariaeduarda/moodboard-mariaeduarda.png" alt="referências criativas">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+ <!-- CARD Projeto Helio-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/helio/moodboard-helio.png" alt="moodboard aluno Helio">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluno Helio
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/helio/helio.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/helio/moodboard-helio.png" alt="referências criativas">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+ <!-- CARD Projeto Paulo-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/projetos/paulo/moodboard-paulo.png" alt="moodboard aluno Paulo">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Aluno Paulo
+                    </span>
+
+                    <h3 class="mural-title">
+                        Moodboard & Referências
+                    </h3>
+
+                    <p class="mural-desc">
+                        Processo criativo figurino.
+                    </p>
+
+                    <!-- MINI GALERIA -->
+                    <div class="mural-gallery">
+                         
+                        <img src="/assets/img/projetos/paulo/paulo1.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/paulo/paulo2.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/paulo/paulo3.png" alt="referências criativas">
+
+                        <img src="/assets/img/projetos/paulo/moodboard-paulo.png" alt="referências criativas">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+<!-- CARD maquiagem-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="/assets/img/maquiagem/croqui1.jpeg" alt="">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Croquis de maquiagem
+                    </span>
+
+                    <h3 class="mural-title">
+                        Rosto vira tela e a criatividade ganha forma em cores.
+                    </h3>
+
+                    <p class="mural-desc">
+                        A Arte de maquiar
+                    </p>
+
+                    <div class="mural-gallery">
+
+                        <img src="/assets/img/maquiagem/croquialuna1.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna2.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna3.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna4.jpeg">
+
+                         <img src="/assets/img/maquiagem/croquialuna5.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna6.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna7.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna8.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna9.jpeg">
+
+                        <img src="/assets/img/maquiagem/croquialuna10.jpeg">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD formato exemplo-->
+            <div class="mural-card">
+
+                <div class="mural-cover">
+                    <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/16b7d5c1e-f861-43be-83ed-6c3127f70e6d.png" alt="">
+                </div>
+
+                <div class="mural-content">
+
+                    <span class="mural-tag">
+                        Confecção
+                    </span>
+
+                    <h3 class="mural-title">
+                        Ateliê em Ação
+                    </h3>
+
+                    <p class="mural-desc">
+                        Ajustes, costura e acabamento artesanal.
+                    </p>
+
+                    <div class="mural-gallery">
+
+                        <img src="https://image.qwenlm.ai/public_source/0898f97f-2abc-44c6-a2d2-0431b1639542/16b7d5c1e-f861-43be-83ed-6c3127f70e6d.png">
+
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=800">
+
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800">
+
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=800">
+
+                    </div>
+
+                    <button class="gallery-btn">
+                        Ver mais fotos
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+
+<div class="gallery-modal">
+
+    <button class="gallery-close">
+        ✕
+    </button>
+
+    <button class="gallery-prev">
+        ❮
+    </button>
+
+    <img class="gallery-modal-img">
+
+    <button class="gallery-next">
+        ❯
+    </button>
+
+    <div class="gallery-counter">
+        1 / 1
+    </div>
+
+</div>
+
+
+
+
+    <!-- ==========================================
+         PROGRAMAÇÃO / TIMELINE
+         ========================================== -->
+    <section class="sec timeline-sec" id="programacao">
+        <div class="wrap">
+            <div class="timeline-center">
+                <div class="sec-label rv" style="justify-content:center;">
+                    <div class="sec-label-bar"></div>
+                    <span class="sec-label-txt">Programação</span>
+                </div>
+                <h2 class="sec-title rv rv-d1">O dia do evento.</h2>
+                <p class="sec-sub rv rv-d2">
+                    Cada momento foi pensado para criar uma experiência inesquecível.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="tl-item rv">
+                    <div class="tl-dot">01</div>
+                    <div class="tl-content">
+                        <span class="tl-time">09:30</span>
+                        <h4 class="tl-title">Recepção e Show Musical</h4>
+                        <p class="tl-desc">Apresentação musical ao vivoDJ recepção - Smokey Dee e alunos</p>
+                    </div>
+                </div>
+                <div class="tl-item rv rv-d1">
+                    <div class="tl-dot">02</div>
+                    <div class="tl-content">
+                        <span class="tl-time">10:30</span>
+                        <h4 class="tl-title">Abertura & Boas-Vindas</h4>
+                        <p class="tl-desc">Apresentação dos alunos do projeto e dos convidados especiais.</p>
+                    </div>
+                </div>
+                <div class="tl-item rv rv-d2">
+                    <div class="tl-dot">03</div>
+                    <div class="tl-content">
+                        <span class="tl-time">11:00</span>
+                        <h4 class="tl-title">Desfile de Figurinos e Maquiagem</h4>
+                        <p class="tl-desc">Apresentação das coleções criadas pelas alunas dentro do circo.</p>
+                    </div>
+                </div>
+                <!-- <div class="tl-item rv rv-d3">
+                    <div class="tl-dot">01</div>
+                    <div class="tl-content">
+                        <span class="tl-time">09:30</span>
+                        <h4 class="tl-title">Show Musical</h4>
+                        <p class="tl-desc">Apresentação musical ao vivo com DJ Smokey Dee e alunos.</p>
+                    </div>
+                </div> -->
+                <!-- <div class="tl-item rv rv-d4">
+                    <div class="tl-dot">05</div>
+                    <div class="tl-content">
+                        <span class="tl-time">12:30</span>
+                        <h4 class="tl-title">Desfile de Maquiagem Artística</h4>
+                        <p class="tl-desc">Apresentação dos looks de maquiagem com iluminação especial.</p>
+                    </div>
+                </div> -->
+                <div class="tl-item rv rv-d5">
+                    <div class="tl-dot">04</div>
+                    <div class="tl-content">
+                        <span class="tl-time">formatura dos alunos</span>
+                        <h4 class="tl-title">Grande Final</h4>
+                        <p class="tl-desc">Formatura dos alunos do projeto rededaora do polo cangaiba e confraternização.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CTA
+         ========================================== -->
+    <section class="cta-sec" id="cta">
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+        <div class="cta-inner">
+            <div class="sec-label rv" style="justify-content:center;">
+                <div class="sec-label-bar"></div>
+                <span class="sec-label-txt">Fique por dentro</span>
+            </div>
+            <h2 class="cta-title rv rv-d1">
+                Acompanhe cada<br><span class="cta-i">momento</span> do evento.
+            </h2>
+            <p class="cta-desc rv rv-d2">
+                Siga nossas redes sociais para updates em tempo real, 
+                bastidores exclusivos e muito mais.
+            </p>
+            <div class="cta-btns rv rv-d3">
+                <a href="https://www.instagram.com/rededaora/" target="_blank" class="btn-1">
+                    Siga no Instagram
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#" class="btn-2">Compartilhar Evento</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand"><em>Rededaora</em></div>
+                <p class="footer-copy">© 2026 Projeto Rededaora. Todos os direitos reservados.</p>
+            </div>
+<div class="footer-socials">
+    
+    <a href="https://www.instagram.com/rededaora/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+        </svg>
+    </a>
+
+
+</div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+  <script src="/mural.js"></script>
+  <script src="/fashion-projects.js"></script>
+
+    </body>
+</html>
+
